@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "app": "WindTone",
+  "displayName": "听风 WindTone",
+  "version": "1.3.23",
+  "versionCode": 195,
+  "tag": "v1.3.23",
+  "publishedAt": "2026-12-03T03:29:09Z",
+  "minSdk": 24,
+  "notes": "**听风 WindTone 1.3.23** —— 本地音乐播放器：无广告、无账号，数据只存本机。\n\n# 手机版 / 车机版 1.3.23\n\n## 更新内容\n\n- 抽屉跟手更顺\n- 松手动画更柔\n\n## 安装包\n\n| 安装包 | 适用设备 |\n| --- | --- |\n| WindTone-v1.3.23-armeabi-v7a.apk | 32 位 ARM |\n| WindTone-v1.3.23-arm64-v8a.apk | 64 位 ARM |\n| WindTone-v1.3.23-x86.apk | 32 位 x86 |\n| WindTone-v1.3.23-x86_64.apk | 64 位 x86 |\n\n**适用系统**：Android 7.0（API 24）及以上，手机 / 车机通用。\n\n**隐私**：音频与歌词只在本机读写；联网仅用于检查更新与使用在线音乐，不采集、不上传个人信息。\n\n<sub>1.3.23（versionCode 195）· 构建于 2026-12-03</sub>",
+  "assets": [
+    {
+      "abi": "arm64-v8a",
+      "file": "WindTone-v1.3.23-arm64-v8a.apk",
+      "size": 5340127,
+      "sha256": "9909e58087f6db44fa2db760756493dce7e07e889b3abd047830c863f0978cb2"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "WindTone-v1.3.23-armeabi-v7a.apk",
+      "size": 4959889,
+      "sha256": "42702d5489f543dd92264647443c006a7d9f52e0f5a4fa2fa2e309f785a07c3e"
+    },
+    {
+      "abi": "x86_64",
+      "file": "WindTone-v1.3.23-x86_64.apk",
+      "size": 5413014,
+      "sha256": "f3390e93820740cbd8634f6a9943475ce937942a8a9b5a7143c721e1c1881026"
+    },
+    {
+      "abi": "x86",
+      "file": "WindTone-v1.3.23-x86.apk",
+      "size": 5370681,
+      "sha256": "2736dd94a9ddebcc6a19b818e474b01c899a85357b618d8ea22d2e7d436982c9"
+    }
+  ]
+}
