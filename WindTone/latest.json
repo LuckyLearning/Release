@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "app": "WindTone",
+  "displayName": "听风 WindTone",
+  "version": "1.3.77",
+  "versionCode": 249,
+  "tag": "v1.3.77",
+  "publishedAt": "2026-12-19T06:20:30Z",
+  "minSdk": 24,
+  "notes": "## 更新内容\n\n- 新增下载管理页面\n- 支持取消重试全部取消\n- 播放页下载进入任务\n- 酷狗封面真正修复",
+  "assets": [
+    {
+      "abi": "arm64-v8a",
+      "file": "WindTone-v1.3.77-arm64-v8a.apk",
+      "size": 5572470,
+      "sha256": "3f40237c7e514f2b9920eb78c859a55183482b7dd7dc2a5dbd83c0e610bfedbb"
+    },
+    {
+      "abi": "armeabi-v7a",
+      "file": "WindTone-v1.3.77-armeabi-v7a.apk",
+      "size": 5192230,
+      "sha256": "36d0d9def87f6c7f95545dbbc074a4de994b3f6400f2a42c73de47c20b57e5a2"
+    },
+    {
+      "abi": "x86_64",
+      "file": "WindTone-v1.3.77-x86_64.apk",
+      "size": 5645360,
+      "sha256": "ead0fd4dabc12a12a59370f3525579b6639daef7ad7ada9a388bcc3c5f6ab552"
+    },
+    {
+      "abi": "x86",
+      "file": "WindTone-v1.3.77-x86.apk",
+      "size": 5603030,
+      "sha256": "2fe85549a5b937a800971e8fa0b6fa4a75a3d7778308a001e9d31b9fad97349b"
+    }
+  ]
+}
