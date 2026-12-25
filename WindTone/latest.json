@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.95",
-  "versionCode": 269,
-  "tag": "v1.3.95",
-  "publishedAt": "2026-12-25T09:28:29Z",
+  "version": "1.3.96",
+  "versionCode": 270,
+  "tag": "v1.3.96",
+  "publishedAt": "2026-12-25T10:26:52Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 全站页面与 Tab 切换动效：底部四 Tab 与主内容区改为整屏横向滑动（新页从右 / 左推入、旧页退 1/4 屏宽并淡出），切 Tab 时保留在线页歌单 / 榜单详情与滚动位置\n- 首页四分类、发现页分类内容与「我的」页「音乐 / 歌单」分段改为短距横滑 + 淡入淡出，选中色、图标微放大与下划线同步渐变\n- 播放页从底部上推展开，设置 / 歌单详情 / 报告等全屏子页从右侧推入并返回，弹层统一上推 + 遮罩渐显；歌单详情退场保留快照避免闪白\n- 所有动效遵循系统动画缩放设置（关闭动画时自动收敛到 1ms）\n- 播放队列弹窗新增定位图标按钮，一键滚动定位到当前播放歌曲；当前播放行整行高亮显示",
+  "notes": "## 更新内容\n\n- 播放队列弹窗新增定位图标按钮，一键滚动定位到当前播放歌曲；当前播放行整行高亮显示\n- 音源关联新增「在线音源清单」：默认读取 github.com/pdone/lx-music-source 的 README「在线导入」段落，自动解析 18 个音源的 GitHub 原始与 gh-proxy 加速在线地址\n- 清单支持「原始 / 加速」链接切换、单项导入与勾选多项批量导入；所选地址失败自动回退其它镜像，已导入显示「已导入」避免重复，导入链路与手动导入一致",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.95-arm64-v8a.apk",
-      "size": 5717854,
-      "sha256": "cce7fbfabc5b2930713f47978e88be1304e6ac56396535550db31ac35c037f9e"
+      "file": "WindTone-v1.3.96-arm64-v8a.apk",
+      "size": 5735586,
+      "sha256": "7642c4d2456de8da2901bb382a45edf8930b30cbc236c2994da986b2417dc8af"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.95-byd-iot-arm64-v8a.apk",
-      "size": 5717874,
-      "sha256": "e796ebd5d53954eeee6fffef39ce45140d004887dbdca5150b3e2e73f0ae531b"
+      "file": "WindTone-v1.3.96-byd-iot-arm64-v8a.apk",
+      "size": 5735606,
+      "sha256": "d91c4ebafb8987641036daf1d67dbac7caf22ba43c1987b59f211512f75c5881"
     }
   ]
 }

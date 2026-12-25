@@ -35,11 +35,11 @@ Release/
 │  └─ …（最多 5 个版本目录）
 ├─ WindTone/
 │  ├─ latest.json
+│  ├─ v1.3.96/
 │  ├─ v1.3.95/
 │  ├─ v1.3.94/
 │  ├─ v1.3.93/
 │  ├─ v1.3.92/
-│  ├─ v1.3.91/
 │  └─ …（最多 5 个版本目录）
 ```
 
@@ -59,7 +59,7 @@ Release/
 | AnyLyric | [`AnyLyric/`](AnyLyric/) | [v0.2.30](AnyLyric/v0.2.30/) | v0.2.30、v0.2.29、v0.2.28、v0.2.27、v0.2.26 |
 | GlucoNote | [`GlucoNote/`](GlucoNote/) | [v1.2.10](GlucoNote/v1.2.10/) | v1.2.10、v1.2.9、v1.2.8、v1.2.7、v1.2.6 |
 | LxMusic | [`LxMusic/`](LxMusic/) | [v0.0.11](LxMusic/v0.0.11/) | v0.0.11、v0.0.10、v0.0.9、v0.0.8、v0.0.7 |
-| 听风 WindTone（Android 本地音乐播放器（含比亚迪车机版 `-byd-iot`）） | [`WindTone/`](WindTone/) | [v1.3.95](WindTone/v1.3.95/) | v1.3.95、v1.3.94、v1.3.93、v1.3.92、v1.3.91 |
+| 听风 WindTone（Android 本地音乐播放器（含比亚迪车机版 `-byd-iot`）） | [`WindTone/`](WindTone/) | [v1.3.96](WindTone/v1.3.96/) | v1.3.96、v1.3.95、v1.3.94、v1.3.93、v1.3.92 |
 
 ## 下载
 
