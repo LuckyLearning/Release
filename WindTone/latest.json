@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.99",
-  "versionCode": 273,
-  "tag": "v1.3.99",
-  "publishedAt": "2026-12-26T09:25:59Z",
+  "version": "1.3.100",
+  "versionCode": 274,
+  "tag": "v1.3.100",
+  "publishedAt": "2026-12-26T10:04:49Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 设置 → 播放新增「打开应用默认进入播放页」开关（默认关闭）：打开后每次启动应用直接进入播放页\n- 设置 → 播放新增「播放页默认进入歌词页」开关（默认关闭）：打开后点开播放页、启动直进与切歌归位都直接停在歌词页\n- 7 分屏下不再在底部额外预留车机 Dock 空白，Tab 栏位置更自然；全屏时仍保留原来的底部让位，避免被系统 Dock 压住",
+  "notes": "## 更新内容\n\n- 修复车机沉浸态下播放页歌名行的「收藏」与「不喜欢」点不了的问题：之前一按就退回完整播放页，收藏 / 不喜欢不会生效；现在点击立即生效，红心与不喜欢状态即时更新，并停留在沉浸歌词页不再跳转\n- 沉浸态下点空白歌词区仍可随时恢复完整播放页（顶栏、控制键等）",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.99-arm64-v8a.apk",
+      "file": "WindTone-v1.3.100-arm64-v8a.apk",
       "size": 5737562,
-      "sha256": "0330ce1e6ad754cb23cb3ddc67cf5899bb9b23f21c0078c02373193119298fab"
+      "sha256": "5e37a6d4a72d3b211431f6b8b590c4893e4eb12aca3fe11428ed6dcb002ab94b"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.99-byd-iot-arm64-v8a.apk",
-      "size": 5737582,
-      "sha256": "f57fa62efeee92d4878dc10d03304426533734e45ecceca0569f6d55991b42ff"
+      "file": "WindTone-v1.3.100-byd-iot-arm64-v8a.apk",
+      "size": 5737586,
+      "sha256": "0b0639d75ae80fce440536dd5a0be5ab455203c773c5f7da949a87538505bebf"
     }
   ]
 }
