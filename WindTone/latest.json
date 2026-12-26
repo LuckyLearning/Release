@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.100",
-  "versionCode": 274,
-  "tag": "v1.3.100",
-  "publishedAt": "2026-12-26T10:04:49Z",
+  "version": "1.3.101",
+  "versionCode": 275,
+  "tag": "v1.3.101",
+  "publishedAt": "2026-12-26T10:39:42Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 修复车机沉浸态下播放页歌名行的「收藏」与「不喜欢」点不了的问题：之前一按就退回完整播放页，收藏 / 不喜欢不会生效；现在点击立即生效，红心与不喜欢状态即时更新，并停留在沉浸歌词页不再跳转\n- 沉浸态下点空白歌词区仍可随时恢复完整播放页（顶栏、控制键等）",
+  "notes": "## 更新内容\n\n- 修复本地歌曲（无同名歌词文件、无内嵌歌词）在设置了「歌词默认获取平台」后不会自动联网取词的问题：现在默认平台为酷狗等任意平台时，会自动按歌名 + 歌手搜索并匹配歌词，无需再手动点「搜索歌词」\n- 默认平台没有结果时会自动尝试其它平台兜底；同目录歌词文件、内嵌歌词与手动选择的歌词仍保持最高优先级\n- 播放页「暂无歌词」提示同步更新为完整 5 步获取顺序",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.100-arm64-v8a.apk",
-      "size": 5737562,
-      "sha256": "5e37a6d4a72d3b211431f6b8b590c4893e4eb12aca3fe11428ed6dcb002ab94b"
+      "file": "WindTone-v1.3.101-arm64-v8a.apk",
+      "size": 5737666,
+      "sha256": "840e441b38658ec4191856e593b2ea2eda9b4d24ccef06633e38bf31b0c21ca9"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.100-byd-iot-arm64-v8a.apk",
-      "size": 5737586,
-      "sha256": "0b0639d75ae80fce440536dd5a0be5ab455203c773c5f7da949a87538505bebf"
+      "file": "WindTone-v1.3.101-byd-iot-arm64-v8a.apk",
+      "size": 5737690,
+      "sha256": "1ab565394275ec30527511c3fa824e917bcec967f8d6a3695ddceee731914c56"
     }
   ]
 }
