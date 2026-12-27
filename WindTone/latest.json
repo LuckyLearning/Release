@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.105",
-  "versionCode": 279,
-  "tag": "v1.3.105",
-  "publishedAt": "2026-12-27T09:29:40Z",
+  "version": "1.3.106",
+  "versionCode": 280,
+  "tag": "v1.3.106",
+  "publishedAt": "2026-12-27T10:59:09Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 修复 v1.3.104 引入的「一播放歌曲就崩溃」：MediaController 的播放态读取（当前曲、进度、循环 / 随机模式、阿里云盘进度）已全部收回到主线程，后台 IO 线程只负责按稳定键回表补主键与数据库落盘；在线队列恢复与断点续播的行为保持不变",
+  "notes": "## 更新内容\n\n- **新增「流畅模式」，低配车机也能跟手**：首次启动按设备硬件自动判定低性能（低内存 / 少核心 / 老 GPU / 低配车机），自动写入默认开关并记住，之后不覆盖用户选择；设置 → 外观新增「性能与流畅度 → 流畅模式」可随时手动开关或恢复默认。开启后关闭播放页背景模糊，停用唱片旋转 / 封面呼吸 / 空态唱片呼吸 / 骨架屏微光 / 列表跳动竖条等常驻动画，压低卡片、底栏与迷你播放条阴影，并把转场动画时长压到约 65%。\n- **进度 / 抽屉 / 弹层不再带动整块界面重组**：播放页进度条、时间标签、迷你进度条、车机曲库进度条改到绘制阶段或 derivedStateOf 读取；侧边抽屉开合与遮罩改到绘制阶段读进度，拖动时不再逐帧重组整页菜单；底部弹层去掉空转的遮罩动画状态、拖动回弹时长跟随动效设置；在线页搜索历史 / 最近播放 / 音源目录加载改为只执行一次，切回不再重新加载。\n- **验证**：新增 `PerformanceModeTest`（5 项）并补充 `SettingsDefaultsTest`；全量 `testDebugUnitTest` 2241 项通过，`-PbydIot=true` 车机版 `assembleBenchmark` 构建成功。",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.105-arm64-v8a.apk",
-      "size": 5737666,
-      "sha256": "bb7354bb9aa3529bb88d6bc5a693c60cee07a727c14586e9edaecd1f6138b681"
+      "file": "WindTone-v1.3.106-arm64-v8a.apk",
+      "size": 5738062,
+      "sha256": "8117a617473c0eca3021ed1cc511ce4e4b68ec0dae0b2217922f9498d5c2d668"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.105-byd-iot-arm64-v8a.apk",
-      "size": 5737690,
-      "sha256": "07754f9805f9e3701d7459e285aee33225f3d395a0a7a527ad428f26bbeda259"
+      "file": "WindTone-v1.3.106-byd-iot-arm64-v8a.apk",
+      "size": 5738086,
+      "sha256": "b5a7b868fec85178bff4a76ca594aa7ff951a6f93976d9be64c457ad5fc23b4d"
     }
   ]
 }
