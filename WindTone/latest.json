@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.103",
-  "versionCode": 277,
-  "tag": "v1.3.103",
-  "publishedAt": "2026-12-27T03:26:25Z",
+  "version": "1.3.104",
+  "versionCode": 278,
+  "tag": "v1.3.104",
+  "publishedAt": "2026-12-27T08:23:53Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 修复「听歌日历」首次打开一直停在「正在统计...」、需手动切换一次月份才显示热力图的问题：左上角工具抽屉、收听报告、播放页返回三条入口统一确保当前月份已发起加载\n- 冷启动的收听报告后台统计完成不再清空正在显示的日历状态；快速连续切换月份时取消旧请求，避免旧月份结果覆盖新月份",
+  "notes": "## 更新内容\n\n- 歌词页沉浸态（隐藏控制键后）不再显示歌名行的收藏红心与「不喜欢」按钮，手机与车机一致；点空白处恢复完整界面后按钮照常出现\n- 修复车机重启后继续播放从在线歌单变回本地音乐的问题：队列与播放态落盘时对内存索引未命中的在线曲按稳定键回表补主键，断点续播恢复出的曲目立即补进索引，确保重开后仍是原在线队列与曲目",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.103-arm64-v8a.apk",
+      "file": "WindTone-v1.3.104-arm64-v8a.apk",
       "size": 5737666,
-      "sha256": "14ce96b3180e97b066449ba7cebd67954d46cd56045fb23e70fbc3dd3001b41b"
+      "sha256": "eafc92bf30c1009410aa11f6053b338faa2b1a76ff9c7b6ff33a0dd729b524c8"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.103-byd-iot-arm64-v8a.apk",
+      "file": "WindTone-v1.3.104-byd-iot-arm64-v8a.apk",
       "size": 5737690,
-      "sha256": "ae36ea6f0ae349cb6cee8f655b592cd3c4938d9e2d12c9db88db67428fc1de65"
+      "sha256": "e1d04418e7869e0e0cdd10d62e5f6d38caf7f547196393107bef17ebd19d65f6"
     }
   ]
 }
