@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.110",
-  "versionCode": 284,
-  "tag": "v1.3.110",
-  "publishedAt": "2026-12-30T23:36:28Z",
+  "version": "1.3.111",
+  "versionCode": 285,
+  "tag": "v1.3.111",
+  "publishedAt": "2026-12-31T14:25:51Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 全局动效更细腻\n- 歌词页自动隐藏可关\n- 车机去掉音效按钮行\n- 重启后续播当前队列\n- 切歌单立即换到新歌",
+  "notes": "## 更新内容\n\n- 歌词独立为同名 lrc\n- 本地歌匹配下载歌词\n- 修复后台起播崩溃",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.110-arm64-v8a.apk",
-      "size": 5706306,
-      "sha256": "8df524f41a908da980a57362ee96ad1516deef0fd7ea60592f87642aabf7bfa3"
+      "file": "WindTone-v1.3.111-arm64-v8a.apk",
+      "size": 5723550,
+      "sha256": "291ea238726b8312e21cb580b895563f682a838a185964fba669792e4452906d"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.110-byd-iot-arm64-v8a.apk",
-      "size": 5722710,
-      "sha256": "6007cf57a2b62636470ee476ff00be1d3e27830e06f94e3089d2eb4ee8b32611"
+      "file": "WindTone-v1.3.111-byd-iot-arm64-v8a.apk",
+      "size": 5723574,
+      "sha256": "cc7948a32089fcf117451f0e1f930dedf9ff673c8d11ef7a0ffea87f04940d00"
     }
   ]
 }
