@@ -1,0 +1,2 @@
+93f953cbc89df74bbcf5923c27bb1406ea4ddb393c4439bcc83535d4e512139b  WindTone-v1.3.112-arm64-v8a.apk
+77713ee3044b908cead3e3bcb6b9797ec3cb0b8c21981075f31ca4ae6f6de372  WindTone-v1.3.112-byd-iot-arm64-v8a.apk
