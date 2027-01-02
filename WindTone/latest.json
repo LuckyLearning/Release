@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.114",
-  "versionCode": 288,
-  "tag": "v1.3.114",
-  "publishedAt": "2027-01-02T03:13:01Z",
+  "version": "1.3.115",
+  "versionCode": 289,
+  "tag": "v1.3.115",
+  "publishedAt": "2027-01-02T04:06:36Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 流畅模式下播放/暂停、收藏、播放模式等图标交换，以及选中变色文字、标签指示条改为即时落位，不再残留淡入淡出与拖影\n- 曲库多选「已选 N」取消缩放/淡入淡出动效，连续勾选文字稳定、操作栏不抖动\n- 系统「关闭动画」时上述控件同样即时落位\n- 补齐流畅模式动效收敛的源码回归契约，防止再次被「全局动效打磨」改回去",
+  "notes": "## 更新内容\n\n- 修复服务销毁时先释放在线缓存 / 音效、后释放播放器导致的退出崩溃隐患：改为先释放 MediaSession 与 ExoPlayer，再释放 SimpleCache、AudioFx、并行分片与协程作用域\n- 修复在线曲目存档多实例互相覆盖导致丢数据：改为进程内共享一份状态并串行落盘，跨实例读回即时可见\n- 修复车机排障报告与日志可读性探测在主线程 fork 子进程 / 写文件造成的卡顿与 ANR 风险，统一移到 IO 线程\n- 修复若干偶发异常：歌词滚动与音源导入协程不再吞掉取消异常；并行分片构造与目录不可用时安全降级单连接；深度扫描设置页缺失时不再崩溃；测速候选为空、耳机广播注销失败、延迟清占位标记等边界情况均已兜底",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.114-arm64-v8a.apk",
-      "size": 5724026,
-      "sha256": "cb635589a1be21631d3a20e9827a7af103b2cdb720802243db369be9a9e9beb2"
+      "file": "WindTone-v1.3.115-arm64-v8a.apk",
+      "size": 5740410,
+      "sha256": "3a8f642a13490027fccc3016dc6caed226f836e36a91a9005b99fd0bad6893ee"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.114-byd-iot-arm64-v8a.apk",
+      "file": "WindTone-v1.3.115-byd-iot-arm64-v8a.apk",
       "size": 5740430,
-      "sha256": "50c5b8898486bb35fa18583928f1abe37fbc9e952abfbb3512b9518a74b4451a"
+      "sha256": "9a424ba6edb6d2a457bad59ba46db42feb53563c2031c9b89928af53250fadf2"
     }
   ]
 }
