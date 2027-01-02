@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.112",
-  "versionCode": 286,
-  "tag": "v1.3.112",
-  "publishedAt": "2027-01-01T09:43:43Z",
+  "version": "1.3.113",
+  "versionCode": 287,
+  "tag": "v1.3.113",
+  "publishedAt": "2027-01-02T02:33:38Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 修复车机重启后续播上次关机前的歌曲与队列\n- 修复下载歌词写入权限不足时的保存与提示\n- 修复通知权限改为首次播放时申请",
+  "notes": "## 更新内容\n\n- 修复下载更新弹窗被改坏：回到系统标准对话框语义，尺寸、点遮罩 / 返回键关闭、内容滚动全部恢复\n- 修复下载中弹窗进度条消失，以及全站 10 处线性进度条因缺少默认高度不可见\n- 修复流畅模式下退场动画途中切换开关导致底部弹层重复回调关闭\n- 修复曲库主列表被过渡动效包裹引起的掉帧与列表状态风险，切选择态回到即时切换\n- 下载线路选择、下载中弹窗长内容补限高滚动，小屏 / 车机横屏不再挤出底部按钮与进度条\n- 新增对话框、进度条与退场时序回归契约测试，防止再次被「动效打磨」改坏",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.112-arm64-v8a.apk",
-      "size": 5724030,
-      "sha256": "93f953cbc89df74bbcf5923c27bb1406ea4ddb393c4439bcc83535d4e512139b"
+      "file": "WindTone-v1.3.113-arm64-v8a.apk",
+      "size": 5724026,
+      "sha256": "b9904de99b8ba929cf501ec8b6eecd9ca428058cdce29225afb26fad4c0b383b"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.112-byd-iot-arm64-v8a.apk",
+      "file": "WindTone-v1.3.113-byd-iot-arm64-v8a.apk",
       "size": 5740434,
-      "sha256": "77713ee3044b908cead3e3bcb6b9797ec3cb0b8c21981075f31ca4ae6f6de372"
+      "sha256": "c3be97130e5214bce6d5803df6f3b8f4f99a115aa9eb05065003d2b642d5b1bd"
     }
   ]
 }
