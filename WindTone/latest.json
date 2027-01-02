@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.118",
-  "versionCode": 292,
-  "tag": "v1.3.118",
-  "publishedAt": "2027-01-02T10:38:16Z",
+  "version": "1.3.119",
+  "versionCode": 293,
+  "tag": "v1.3.119",
+  "publishedAt": "2027-01-02T12:20:42Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 修复下载空文件污染\n- 修复歌词时间轴乱码\n- 修复锁屏歌词串歌\n- 修复在线存档丢数据\n- 收敛媒体连接与解析",
+  "notes": "## 更新内容\n\n- 修复歌词导出乱码\n- 修复并发与续播错位\n- 加固导入与缓冲边界",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.118-arm64-v8a.apk",
-      "size": 5789620,
-      "sha256": "c6941480239d086b734584818956312be71f38f8d9a5e33b4ed448b2180f91dd"
+      "file": "WindTone-v1.3.119-arm64-v8a.apk",
+      "size": 5789756,
+      "sha256": "1776ed8899abdea22cbb15c49a033b81d80005b4ede723073dc1fa33d772fab2"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.118-byd-iot-arm64-v8a.apk",
-      "size": 5789644,
-      "sha256": "e45dbee4fcb954b4960f184aefaeaa4204bb753b3c3da1590be76d57d41e6da2"
+      "file": "WindTone-v1.3.119-byd-iot-arm64-v8a.apk",
+      "size": 5789776,
+      "sha256": "417338cac074c1edc264ba150535f849ee241fbd21e1c26597ac5bcf427c739b"
     }
   ]
 }
