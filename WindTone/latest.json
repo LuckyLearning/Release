@@ -2,26 +2,26 @@
   "schema": 1,
   "app": "WindTone",
   "displayName": "听风 WindTone",
-  "version": "1.3.117",
-  "versionCode": 291,
-  "tag": "v1.3.117",
-  "publishedAt": "2027-01-02T07:58:19Z",
+  "version": "1.3.118",
+  "versionCode": 292,
+  "tag": "v1.3.118",
+  "publishedAt": "2027-01-02T10:38:16Z",
   "minSdk": 24,
-  "notes": "## 更新内容\n\n- 在线曲目存档改为追加日志：新增曲目只往 `online_tracks.journal` 追加一行（带 CRC32 校验），不再每次重写整份 JSON 快照；超过阈值自动压缩回快照。日志尾部残行、校验失败行、旧版无版本号快照、中断后残留日志均有对应恢复处理，并补了 10 条中断/损坏恢复测试\n- 新增 Baseline Profile：在模拟器上真实采集启动与四个主 Tab 路径，产出 2703 条 ART 预编译规则随包发布，首次启动后由 `profileinstaller` 后台完成 AOT 预热，改善冷启动与首帧\n- 歌单解析正则改为常量与按 key 缓存，不再每次解析网页现场编译；换源、在线库写入注释同步到新的落盘语义\n- 模拟器全链路验证：三个指定音源（flower / feichangdao / fish）加载与取址测试通过；fish 音源导入后在线搜索 `love` 返回 30 首、平台筛选齐全，点播可正常出声，封面、在线歌词与 30 首队列均正常",
+  "notes": "## 更新内容\n\n- 修复下载空文件污染\n- 修复歌词时间轴乱码\n- 修复锁屏歌词串歌\n- 修复在线存档丢数据\n- 收敛媒体连接与解析",
   "assets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.117-arm64-v8a.apk",
-      "size": 5789624,
-      "sha256": "d108fe67e591ea6b469a80a18789b1555e2cdc2618fe2b478560dc4d4923533f"
+      "file": "WindTone-v1.3.118-arm64-v8a.apk",
+      "size": 5789620,
+      "sha256": "c6941480239d086b734584818956312be71f38f8d9a5e33b4ed448b2180f91dd"
     }
   ],
   "bydIotAssets": [
     {
       "abi": "arm64-v8a",
-      "file": "WindTone-v1.3.117-byd-iot-arm64-v8a.apk",
+      "file": "WindTone-v1.3.118-byd-iot-arm64-v8a.apk",
       "size": 5789644,
-      "sha256": "4ac81bf8a83d427c41f9c55a7eb42fe6e36b332dd9894278aedc159df18e4534"
+      "sha256": "e45dbee4fcb954b4960f184aefaeaa4204bb753b3c3da1590be76d57d41e6da2"
     }
   ]
 }
